@@ -1,0 +1,12 @@
+[package]
+name = "wast_treesitter"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+atty = "0.2.14"
+tree-sitter = "0.25.8"
+wat-parser = { path = "external/parser/wat/bindings/rust" }
+
+[build-dependencies]
+cc="*"
